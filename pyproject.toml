@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rattle-dtw"
+version = "0.1.0"
+description = "Linear-memory dynamic time warping distance for unsigned integer series"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.optional-dependencies]
+test = ["dtw==1.4.0", "numpy", "scipy"]
+
+[tool.setuptools]
+py-modules = ["rattle_dtw"]
+include-package-data = false
